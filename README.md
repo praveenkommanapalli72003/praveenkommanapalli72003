@@ -58,7 +58,7 @@
 
 ### 🗄️ Databases & Cloud
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql,firebase,aws,azure,gcp,docker,kubernetes&perline=9" />
+  <img src="https://skillicons.dev/icons?i=mysql,docker,kubernetes&perline=9" />
 </p>
 
 ### 🛠️ Tools & Technologies
