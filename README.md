@@ -86,12 +86,12 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=praveenkommanapalli72003&layout=compact&theme=shades-of-purple&hide_border=true&langs_count=8" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=praveenkommanapalli72003&layout=compact&theme=shades-of-purple&hide_border=true&langs_count=8"/>
 </p>
 
 ### 📅 GitHub Activity Graph
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=praveenkommanapalli72003&theme=react-dark&bg_color=0D1117&hide_border=true&area=true&custom_title=My%20Contribution%20Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=praveenkommanapalli72003&theme=react-dark&bg_color=0D1117&hide_border=true&area=true&custom_title=My%20Contribution%20Graph"/>
 </p>
 
 <!-- Animated Divider -->
