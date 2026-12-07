@@ -82,7 +82,7 @@
 
 ### 📊 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=praveenkommanapalli72003&show_icons=true&theme=midnight-purple&count_private=true&include_all_commits=true&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api?username=praveenkommanapalli72003&show_icons=true&theme=midnight-purple&count_private=true&include_all_commits=true&hide_border=true"/>
 </p>
 
 <p align="center">
